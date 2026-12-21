@@ -1,37 +1,47 @@
-# Lee-JJaemin
- <div class="header">
-      <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=F5C0CA&text=JAEMIN's%20GitHub%20&height=150&fontSize=60&descAlignY=75&descAlign=60" alt="JAEMIN's GitHub">
-    </div>
-<div align= "center">
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🧑‍💻 Contact me 🧑‍💻 </h2>
-    <div align= "center">  </a>
-          </a>
-         <a href=https://www.instagram.com/1.07s___> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=Instagram&logoColor=white&link=https://www.instagram.com/1.07s___"> </a>
-         <a href=mailto:jaemini154@gmail.com> <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=Gmail&logoColor=white&link=mailto:jaemini154@gmail.com"> </a>
-          </div><br>
-    <div align= "center">  </div> 
-    <h2 align="center">📧 Email 📧</h2>
-<p align="center">
-  <Strong> jaemin_0107@naver.com </Strong>
-<br>
- <Strong> jaemini154@gmail.com </Strong>
-</p><br>
-<div align= "center">
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> ✨ Tech Stack ✨ </h2>
-    <div style="margin: 0 auto; text-align: center;" align= "center"> 
-         <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white">
-         <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=Flask&logoColor=white">
-         <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white">
-         <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=C&logoColor=white">
-         <img src="https://img.shields.io/badge/Amazon%20AWS-232F3E?style=for-the-badge&logo=Amazon%20AWS&logoColor=white">
-         <br/>
-         <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=Java&logoColor=white">
-         <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=Spring&logoColor=white">
-         <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=Spring%20Boot&logoColor=white">
-         <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=Git&logoColor=white">
-         <img src="https://img.shields.io/badge/Github-181717?style=for-the-badge&logo=Github&logoColor=white">
-    </div>
-</div><br>
+<div align="center">
 
+# 이재민 · Jaemin Lee
 
-<br>
+**숭실대학교 컴퓨터학부** · Computer Architecture & Systems에 관심 있는 학부생
+
+</div>
+
+---
+
+### 🔍 Interests
+
+- **Memory & Storage Systems** — NAND Flash, SSD, 메모리 계층 구조
+- **Systems for AI** — AI 워크로드의 데이터 이동 병목, Near-Data Processing
+- **Computer Architecture** — 게이트에서 프로세서, 메모리 계층까지 이어지는 구조
+
+### 📚 Coursework
+
+| 분야 | 과목 |
+| --- | --- |
+| 하드웨어 · 시스템 | 컴퓨터공학응용기초, 컴퓨터시스템기초설계, 논리설계, 컴퓨터구조 |
+| 소프트웨어 기초 | 프로그래밍1·2 및 실습, 자료구조, 알고리즘, 객체지향프로그래밍 |
+| 수학 | 컴퓨터수학1·2, 선형대수, 확률및통계 |
+| 수강 예정 (2027-1) | 운영체제 |
+
+### 🛠 Projects
+
+| 프로젝트 | 설명 | 기술 |
+| --- | --- | --- |
+| [ClassPulse](https://github.com/jaemini154-bit/ClassPulse-leejaemin) | 수업 중 실시간 질문 · 퀴즈 · 이해도 분석을 지원하는 Android 앱 (팀 프로젝트) | Java, Android, Firebase |
+
+### 💻 Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=C&logoColor=white">
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white">
+  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=Android&logoColor=white">
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=Firebase&logoColor=black">
+  <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=Unity&logoColor=white">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white">
+</p>
+
+### 📫 Contact
+
+- Email: jaemini154@gmail.com
