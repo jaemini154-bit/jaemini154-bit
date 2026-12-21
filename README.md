@@ -27,7 +27,8 @@
 
 | 프로젝트 | 설명 | 기술 |
 | --- | --- | --- |
-| [ClassPulse](https://github.com/jaemini154-bit/ClassPulse-leejaemin) | 수업 중 실시간 질문 · 퀴즈 · 이해도 분석을 지원하는 Android 앱 (팀 프로젝트) | Java, Android, Firebase |
+| 모션인식 복싱 피트니스 게임 | 웹캠으로 사용자의 스켈레톤을 인식해 3D 아바타로 보스전을 치르는 복싱 피트니스 게임 (5인 팀 프로젝트)<br>**담당**: 복싱 전투를 제외한 게임 진행 흐름 전체 — 로그인 · 회원가입, 웹캠 확인, 인트로 영상, 모드 · 보스 난이도 선택, 랭킹 화면<br>단독 테스트용 모션캡처 서버 구성 (MediaPipe로 관절 33개 추출 → UDP로 Unity에 전송) | Unity, C#, Python, MediaPipe, OpenCV |
+| [ClassPulse](https://github.com/jaemini154-bit/ClassPulse-leejaemin) | 수업 중 실시간 질문 · 퀴즈 · 이해도 분석을 지원하는 Android 앱 (팀 프로젝트)<br>**담당**: 앱 UI 개선 | Java, Android, Firebase |
 
 ### 💻 Tech Stack
 
